@@ -1,0 +1,6 @@
+episode,tau,rho,note
+E1,0.0057,0.046,"tau and rho of old E0,E1 averaged with the failure-share weights (0.43/0.57); tau = time fraction to first upper-stage cutoff (cost-free proxy); rho = partial-failure share"
+E2,0.149,0.046,
+E3,0.29,0.046,
+E4,0.65,0.046,
+E5,1.0,0.5,"old E5,E6 (both tau 1.0, rho 0.5; rho from 10 partial of 20 failures; set 0.046 for a monotone staircase)"

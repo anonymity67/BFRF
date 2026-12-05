@@ -1,0 +1,7 @@
+# Exact versions with which `python reproduce.py --full` reproduced every shipped file (Python 3.13, Linux).
+# To recreate: python -m venv .venv ; .venv\Scripts\activate (Windows) ; pip install -r requirements-lock.txt
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.11.2
+scikit-learn==1.9.1

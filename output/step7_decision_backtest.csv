@@ -1,0 +1,271 @@
+max_tests,test_cost,vehicles,V,item,kind,value,lo,hi
+3,0.0,96,1,always C,mean realised loss,0.2467,,
+3,0.0,96,1,always TC,mean realised loss,0.1865,,
+3,0.0,96,1,FAA-style + fixed plan,mean realised loss,0.2467,,
+3,0.0,96,1,FAA-style + exact adaptive,mean realised loss,0.2467,,
+3,0.0,96,1,FAA-style + RL,mean realised loss,0.2517,,
+3,0.0,96,1,BFRF + fixed plan,mean realised loss,0.2467,,
+3,0.0,96,1,BFRF + exact adaptive,mean realised loss,0.2467,,
+3,0.0,96,1,BFRF + RL,mean realised loss,0.2467,,
+3,0.0,96,1,FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),0.005,-0.0,0.0149
+3,0.0,96,1,FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+3,0.0,96,1,BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+3,0.0,96,1,BFRF + RL  minus  FAA-style + RL,difference (negative = first better),-0.005,-0.0149,0.0
+3,0.0,96,1,BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),-0.0,-0.0,0.0
+3,0.0,96,1,BFRF + fixed plan  minus  always C,difference (negative = first better),0.0,0.0,0.0
+3,0.0,96,1,FAA-style + fixed plan  minus  always C,difference (negative = first better),0.0,0.0,0.0
+3,0.0,96,3,always C,mean realised loss,0.6009,,
+3,0.0,96,3,always TC,mean realised loss,0.3532,,
+3,0.0,96,3,FAA-style + fixed plan,mean realised loss,0.3974,,
+3,0.0,96,3,FAA-style + exact adaptive,mean realised loss,0.3974,,
+3,0.0,96,3,FAA-style + RL,mean realised loss,0.3693,,
+3,0.0,96,3,BFRF + fixed plan,mean realised loss,0.5513,,
+3,0.0,96,3,BFRF + exact adaptive,mean realised loss,0.5513,,
+3,0.0,96,3,BFRF + RL,mean realised loss,0.4838,,
+3,0.0,96,3,FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),-0.0281,-0.0951,0.0121
+3,0.0,96,3,FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+3,0.0,96,3,BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),0.1539,-0.0605,0.3923
+3,0.0,96,3,BFRF + RL  minus  FAA-style + RL,difference (negative = first better),0.1145,-0.0862,0.325
+3,0.0,96,3,BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),-0.0675,-0.1416,-0.0104
+3,0.0,96,3,BFRF + fixed plan  minus  always C,difference (negative = first better),-0.0496,-0.2141,0.1137
+3,0.0,96,3,FAA-style + fixed plan  minus  always C,difference (negative = first better),-0.2035,-0.449,0.0276
+3,0.0,96,5,always C,mean realised loss,0.9551,,
+3,0.0,96,5,always TC,mean realised loss,0.5199,,
+3,0.0,96,5,FAA-style + fixed plan,mean realised loss,0.5165,,
+3,0.0,96,5,FAA-style + exact adaptive,mean realised loss,0.5165,,
+3,0.0,96,5,FAA-style + RL,mean realised loss,0.4968,,
+3,0.0,96,5,BFRF + fixed plan,mean realised loss,0.7874,,
+3,0.0,96,5,BFRF + exact adaptive,mean realised loss,0.7829,,
+3,0.0,96,5,BFRF + RL,mean realised loss,0.5639,,
+3,0.0,96,5,FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),-0.0197,-0.0754,0.0347
+3,0.0,96,5,FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+3,0.0,96,5,BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),0.2709,-0.063,0.634
+3,0.0,96,5,BFRF + RL  minus  FAA-style + RL,difference (negative = first better),0.0672,-0.1131,0.2283
+3,0.0,96,5,BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),-0.2235,-0.5246,0.057
+3,0.0,96,5,BFRF + fixed plan  minus  always C,difference (negative = first better),-0.1677,-0.4465,0.0823
+3,0.0,96,5,FAA-style + fixed plan  minus  always C,difference (negative = first better),-0.4386,-0.8495,-0.0621
+3,0.0,96,7,always C,mean realised loss,1.3092,,
+3,0.0,96,7,always TC,mean realised loss,0.6865,,
+3,0.0,96,7,FAA-style + fixed plan,mean realised loss,0.6623,,
+3,0.0,96,7,FAA-style + exact adaptive,mean realised loss,0.6623,,
+3,0.0,96,7,FAA-style + RL,mean realised loss,0.6364,,
+3,0.0,96,7,BFRF + fixed plan,mean realised loss,0.7773,,
+3,0.0,96,7,BFRF + exact adaptive,mean realised loss,0.7773,,
+3,0.0,96,7,BFRF + RL,mean realised loss,0.6303,,
+3,0.0,96,7,FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),-0.0259,-0.0778,0.0
+3,0.0,96,7,FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+3,0.0,96,7,BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),0.115,-0.2496,0.4852
+3,0.0,96,7,BFRF + RL  minus  FAA-style + RL,difference (negative = first better),-0.006,-0.1056,0.0907
+3,0.0,96,7,BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),-0.1469,-0.4971,0.1509
+3,0.0,96,7,BFRF + fixed plan  minus  always C,difference (negative = first better),-0.532,-1.056,-0.0714
+3,0.0,96,7,FAA-style + fixed plan  minus  always C,difference (negative = first better),-0.6469,-1.222,-0.1245
+3,0.0,96,10,always C,mean realised loss,1.8405,,
+3,0.0,96,10,always TC,mean realised loss,0.9365,,
+3,0.0,96,10,FAA-style + fixed plan,mean realised loss,0.8811,,
+3,0.0,96,10,FAA-style + exact adaptive,mean realised loss,0.8811,,
+3,0.0,96,10,FAA-style + RL,mean realised loss,0.8811,,
+3,0.0,96,10,BFRF + fixed plan,mean realised loss,0.8731,,
+3,0.0,96,10,BFRF + exact adaptive,mean realised loss,0.9772,,
+3,0.0,96,10,BFRF + RL,mean realised loss,0.9134,,
+3,0.0,96,10,FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),0.0,-0.0,0.0
+3,0.0,96,10,FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+3,0.0,96,10,BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),-0.008,-0.3276,0.308
+3,0.0,96,10,BFRF + RL  minus  FAA-style + RL,difference (negative = first better),0.0324,-0.0765,0.1689
+3,0.0,96,10,BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),0.0404,-0.1703,0.2513
+3,0.0,96,10,BFRF + fixed plan  minus  always C,difference (negative = first better),-0.9674,-1.7247,-0.25
+3,0.0,96,10,FAA-style + fixed plan  minus  always C,difference (negative = first better),-0.9594,-1.7845,-0.2184
+3,0.0,96,all V (mean),always C,mean realised loss,0.9905,,
+3,0.0,96,all V (mean),always TC,mean realised loss,0.5365,,
+3,0.0,96,all V (mean),FAA-style + fixed plan,mean realised loss,0.5408,,
+3,0.0,96,all V (mean),FAA-style + exact adaptive,mean realised loss,0.5408,,
+3,0.0,96,all V (mean),FAA-style + RL,mean realised loss,0.527,,
+3,0.0,96,all V (mean),BFRF + fixed plan,mean realised loss,0.6472,,
+3,0.0,96,all V (mean),BFRF + exact adaptive,mean realised loss,0.6671,,
+3,0.0,96,all V (mean),BFRF + RL,mean realised loss,0.5677,,
+3,0.0,96,all V (mean),FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),-0.0138,-0.0305,0.0
+3,0.0,96,all V (mean),FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+3,0.0,96,all V (mean),BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),0.1063,-0.0956,0.3148
+3,0.0,96,all V (mean),BFRF + RL  minus  FAA-style + RL,difference (negative = first better),0.0406,-0.052,0.122
+3,0.0,96,all V (mean),BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),-0.0795,-0.2193,0.0436
+3,0.0,96,all V (mean),BFRF + fixed plan  minus  always C,difference (negative = first better),-0.3433,-0.6396,-0.066
+3,0.0,96,all V (mean),FAA-style + fixed plan  minus  always C,difference (negative = first better),-0.4497,-0.8556,-0.0772
+3,0.5,96,1,always C,mean realised loss,0.2467,,
+3,0.5,96,1,always TC,mean realised loss,0.6865,,
+3,0.5,96,1,FAA-style + fixed plan,mean realised loss,0.2467,,
+3,0.5,96,1,FAA-style + exact adaptive,mean realised loss,0.2467,,
+3,0.5,96,1,FAA-style + RL,mean realised loss,0.2467,,
+3,0.5,96,1,BFRF + fixed plan,mean realised loss,0.2467,,
+3,0.5,96,1,BFRF + exact adaptive,mean realised loss,0.2467,,
+3,0.5,96,1,BFRF + RL,mean realised loss,0.2467,,
+3,0.5,96,1,FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),-0.0,-0.0,0.0
+3,0.5,96,1,FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,1,BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,1,BFRF + RL  minus  FAA-style + RL,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,1,BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),-0.0,-0.0,0.0
+3,0.5,96,1,BFRF + fixed plan  minus  always C,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,1,FAA-style + fixed plan  minus  always C,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,3,always C,mean realised loss,0.6009,,
+3,0.5,96,3,always TC,mean realised loss,0.8532,,
+3,0.5,96,3,FAA-style + fixed plan,mean realised loss,0.6009,,
+3,0.5,96,3,FAA-style + exact adaptive,mean realised loss,0.6009,,
+3,0.5,96,3,FAA-style + RL,mean realised loss,0.6009,,
+3,0.5,96,3,BFRF + fixed plan,mean realised loss,0.6009,,
+3,0.5,96,3,BFRF + exact adaptive,mean realised loss,0.6009,,
+3,0.5,96,3,BFRF + RL,mean realised loss,0.6009,,
+3,0.5,96,3,FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),0.0,-0.0,0.0
+3,0.5,96,3,FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,3,BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,3,BFRF + RL  minus  FAA-style + RL,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,3,BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),0.0,-0.0,0.0
+3,0.5,96,3,BFRF + fixed plan  minus  always C,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,3,FAA-style + fixed plan  minus  always C,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,5,always C,mean realised loss,0.9551,,
+3,0.5,96,5,always TC,mean realised loss,1.0199,,
+3,0.5,96,5,FAA-style + fixed plan,mean realised loss,0.9551,,
+3,0.5,96,5,FAA-style + exact adaptive,mean realised loss,0.9551,,
+3,0.5,96,5,FAA-style + RL,mean realised loss,0.9551,,
+3,0.5,96,5,BFRF + fixed plan,mean realised loss,0.9551,,
+3,0.5,96,5,BFRF + exact adaptive,mean realised loss,0.9551,,
+3,0.5,96,5,BFRF + RL,mean realised loss,0.9551,,
+3,0.5,96,5,FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),-0.0,-0.0,0.0
+3,0.5,96,5,FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,5,BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,5,BFRF + RL  minus  FAA-style + RL,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,5,BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),-0.0,-0.0,0.0
+3,0.5,96,5,BFRF + fixed plan  minus  always C,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,5,FAA-style + fixed plan  minus  always C,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,7,always C,mean realised loss,1.3092,,
+3,0.5,96,7,always TC,mean realised loss,1.1865,,
+3,0.5,96,7,FAA-style + fixed plan,mean realised loss,1.3092,,
+3,0.5,96,7,FAA-style + exact adaptive,mean realised loss,1.3092,,
+3,0.5,96,7,FAA-style + RL,mean realised loss,1.3092,,
+3,0.5,96,7,BFRF + fixed plan,mean realised loss,1.3092,,
+3,0.5,96,7,BFRF + exact adaptive,mean realised loss,1.3092,,
+3,0.5,96,7,BFRF + RL,mean realised loss,1.2936,,
+3,0.5,96,7,FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),-0.0,-0.0,0.0
+3,0.5,96,7,FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,7,BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,7,BFRF + RL  minus  FAA-style + RL,difference (negative = first better),-0.0156,-0.0677,0.0139
+3,0.5,96,7,BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),-0.0156,-0.0677,0.0139
+3,0.5,96,7,BFRF + fixed plan  minus  always C,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,7,FAA-style + fixed plan  minus  always C,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,10,always C,mean realised loss,1.8405,,
+3,0.5,96,10,always TC,mean realised loss,1.4365,,
+3,0.5,96,10,FAA-style + fixed plan,mean realised loss,1.8405,,
+3,0.5,96,10,FAA-style + exact adaptive,mean realised loss,1.8405,,
+3,0.5,96,10,FAA-style + RL,mean realised loss,1.844,,
+3,0.5,96,10,BFRF + fixed plan,mean realised loss,1.6829,,
+3,0.5,96,10,BFRF + exact adaptive,mean realised loss,1.6829,,
+3,0.5,96,10,BFRF + RL,mean realised loss,1.7408,,
+3,0.5,96,10,FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),0.0035,0.0,0.0087
+3,0.5,96,10,FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,10,BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),-0.1576,-0.5788,0.2478
+3,0.5,96,10,BFRF + RL  minus  FAA-style + RL,difference (negative = first better),-0.1032,-0.6077,0.3899
+3,0.5,96,10,BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),0.0578,-0.1838,0.3471
+3,0.5,96,10,BFRF + fixed plan  minus  always C,difference (negative = first better),-0.1576,-0.5788,0.2478
+3,0.5,96,10,FAA-style + fixed plan  minus  always C,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,all V (mean),always C,mean realised loss,0.9905,,
+3,0.5,96,all V (mean),always TC,mean realised loss,1.0365,,
+3,0.5,96,all V (mean),FAA-style + fixed plan,mean realised loss,0.9905,,
+3,0.5,96,all V (mean),FAA-style + exact adaptive,mean realised loss,0.9905,,
+3,0.5,96,all V (mean),FAA-style + RL,mean realised loss,0.9912,,
+3,0.5,96,all V (mean),BFRF + fixed plan,mean realised loss,0.959,,
+3,0.5,96,all V (mean),BFRF + exact adaptive,mean realised loss,0.959,,
+3,0.5,96,all V (mean),BFRF + RL,mean realised loss,0.9674,,
+3,0.5,96,all V (mean),FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),0.0007,-0.0,0.0017
+3,0.5,96,all V (mean),FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+3,0.5,96,all V (mean),BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),-0.0315,-0.1158,0.0496
+3,0.5,96,all V (mean),BFRF + RL  minus  FAA-style + RL,difference (negative = first better),-0.0238,-0.1265,0.0769
+3,0.5,96,all V (mean),BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),0.0084,-0.0385,0.0666
+3,0.5,96,all V (mean),BFRF + fixed plan  minus  always C,difference (negative = first better),-0.0315,-0.1158,0.0496
+3,0.5,96,all V (mean),FAA-style + fixed plan  minus  always C,difference (negative = first better),0.0,0.0,0.0
+1,0.0,143,1,always C,mean realised loss,0.2739,,
+1,0.0,143,1,always TC,mean realised loss,0.2137,,
+1,0.0,143,1,FAA-style + fixed plan,mean realised loss,0.2739,,
+1,0.0,143,1,FAA-style + exact adaptive,mean realised loss,0.2739,,
+1,0.0,143,1,FAA-style + RL,mean realised loss,0.275,,
+1,0.0,143,1,BFRF + fixed plan,mean realised loss,0.2739,,
+1,0.0,143,1,BFRF + exact adaptive,mean realised loss,0.2739,,
+1,0.0,143,1,BFRF + RL,mean realised loss,0.2739,,
+1,0.0,143,1,FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),0.0011,-0.007,0.0103
+1,0.0,143,1,FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+1,0.0,143,1,BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+1,0.0,143,1,BFRF + RL  minus  FAA-style + RL,difference (negative = first better),-0.0011,-0.0103,0.007
+1,0.0,143,1,BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),-0.0,-0.0,-0.0
+1,0.0,143,1,BFRF + fixed plan  minus  always C,difference (negative = first better),0.0,0.0,0.0
+1,0.0,143,1,FAA-style + fixed plan  minus  always C,difference (negative = first better),0.0,0.0,0.0
+1,0.0,143,3,always C,mean realised loss,0.6655,,
+1,0.0,143,3,always TC,mean realised loss,0.4095,,
+1,0.0,143,3,FAA-style + fixed plan,mean realised loss,0.5574,,
+1,0.0,143,3,FAA-style + exact adaptive,mean realised loss,0.5574,,
+1,0.0,143,3,FAA-style + RL,mean realised loss,0.4895,,
+1,0.0,143,3,BFRF + fixed plan,mean realised loss,0.6166,,
+1,0.0,143,3,BFRF + exact adaptive,mean realised loss,0.6166,,
+1,0.0,143,3,BFRF + RL,mean realised loss,0.5957,,
+1,0.0,143,3,FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),-0.0679,-0.1789,0.0366
+1,0.0,143,3,FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+1,0.0,143,3,BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),0.0592,-0.0701,0.1975
+1,0.0,143,3,BFRF + RL  minus  FAA-style + RL,difference (negative = first better),0.1062,-0.0305,0.2495
+1,0.0,143,3,BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),-0.021,-0.0643,0.0015
+1,0.0,143,3,BFRF + fixed plan  minus  always C,difference (negative = first better),-0.0489,-0.1606,0.0628
+1,0.0,143,3,FAA-style + fixed plan  minus  always C,difference (negative = first better),-0.1081,-0.2563,0.0359
+1,0.0,143,5,always C,mean realised loss,1.0571,,
+1,0.0,143,5,always TC,mean realised loss,0.6053,,
+1,0.0,143,5,FAA-style + fixed plan,mean realised loss,0.7733,,
+1,0.0,143,5,FAA-style + exact adaptive,mean realised loss,0.7733,,
+1,0.0,143,5,FAA-style + RL,mean realised loss,0.6254,,
+1,0.0,143,5,BFRF + fixed plan,mean realised loss,0.9335,,
+1,0.0,143,5,BFRF + exact adaptive,mean realised loss,0.9335,,
+1,0.0,143,5,BFRF + RL,mean realised loss,0.8132,,
+1,0.0,143,5,FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),-0.1479,-0.2899,-0.0356
+1,0.0,143,5,FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+1,0.0,143,5,BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),0.1602,-0.0876,0.412
+1,0.0,143,5,BFRF + RL  minus  FAA-style + RL,difference (negative = first better),0.1878,0.0246,0.3725
+1,0.0,143,5,BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),-0.1203,-0.2751,0.0108
+1,0.0,143,5,BFRF + fixed plan  minus  always C,difference (negative = first better),-0.1236,-0.3074,0.0604
+1,0.0,143,5,FAA-style + fixed plan  minus  always C,difference (negative = first better),-0.2838,-0.5995,0.0091
+1,0.0,143,7,always C,mean realised loss,1.4487,,
+1,0.0,143,7,always TC,mean realised loss,0.8011,,
+1,0.0,143,7,FAA-style + fixed plan,mean realised loss,0.9944,,
+1,0.0,143,7,FAA-style + exact adaptive,mean realised loss,0.9944,,
+1,0.0,143,7,FAA-style + RL,mean realised loss,0.8313,,
+1,0.0,143,7,BFRF + fixed plan,mean realised loss,1.1223,,
+1,0.0,143,7,BFRF + exact adaptive,mean realised loss,1.1223,,
+1,0.0,143,7,BFRF + RL,mean realised loss,0.94,,
+1,0.0,143,7,FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),-0.1631,-0.3573,-0.017
+1,0.0,143,7,FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+1,0.0,143,7,BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),0.1279,-0.183,0.472
+1,0.0,143,7,BFRF + RL  minus  FAA-style + RL,difference (negative = first better),0.1087,-0.0185,0.2704
+1,0.0,143,7,BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),-0.1824,-0.4809,0.0829
+1,0.0,143,7,BFRF + fixed plan  minus  always C,difference (negative = first better),-0.3264,-0.6668,-0.0263
+1,0.0,143,7,FAA-style + fixed plan  minus  always C,difference (negative = first better),-0.4543,-0.8992,-0.0411
+1,0.0,143,10,always C,mean realised loss,2.0362,,
+1,0.0,143,10,always TC,mean realised loss,1.0948,,
+1,0.0,143,10,FAA-style + fixed plan,mean realised loss,1.3021,,
+1,0.0,143,10,FAA-style + exact adaptive,mean realised loss,1.3021,,
+1,0.0,143,10,FAA-style + RL,mean realised loss,1.1181,,
+1,0.0,143,10,BFRF + fixed plan,mean realised loss,1.4346,,
+1,0.0,143,10,BFRF + exact adaptive,mean realised loss,1.4346,,
+1,0.0,143,10,BFRF + RL,mean realised loss,1.2533,,
+1,0.0,143,10,FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),-0.184,-0.4404,0.0025
+1,0.0,143,10,FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+1,0.0,143,10,BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),0.1325,-0.1487,0.4144
+1,0.0,143,10,BFRF + RL  minus  FAA-style + RL,difference (negative = first better),0.1352,-0.0751,0.3705
+1,0.0,143,10,BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),-0.1813,-0.4634,0.0762
+1,0.0,143,10,BFRF + fixed plan  minus  always C,difference (negative = first better),-0.6015,-1.1642,-0.0401
+1,0.0,143,10,FAA-style + fixed plan  minus  always C,difference (negative = first better),-0.734,-1.3675,-0.1028
+1,0.0,143,all V (mean),always C,mean realised loss,1.0963,,
+1,0.0,143,all V (mean),always TC,mean realised loss,0.6249,,
+1,0.0,143,all V (mean),FAA-style + fixed plan,mean realised loss,0.7802,,
+1,0.0,143,all V (mean),FAA-style + exact adaptive,mean realised loss,0.7802,,
+1,0.0,143,all V (mean),FAA-style + RL,mean realised loss,0.6679,,
+1,0.0,143,all V (mean),BFRF + fixed plan,mean realised loss,0.8762,,
+1,0.0,143,all V (mean),BFRF + exact adaptive,mean realised loss,0.8762,,
+1,0.0,143,all V (mean),BFRF + RL,mean realised loss,0.7752,,
+1,0.0,143,all V (mean),FAA-style + RL  minus  FAA-style + fixed plan,difference (negative = first better),-0.1124,-0.2177,-0.0303
+1,0.0,143,all V (mean),FAA-style + exact adaptive  minus  FAA-style + fixed plan,difference (negative = first better),0.0,0.0,0.0
+1,0.0,143,all V (mean),BFRF + fixed plan  minus  FAA-style + fixed plan,difference (negative = first better),0.096,-0.0597,0.2613
+1,0.0,143,all V (mean),BFRF + RL  minus  FAA-style + RL,difference (negative = first better),0.1073,0.0015,0.227
+1,0.0,143,all V (mean),BFRF + RL  minus  BFRF + fixed plan,difference (negative = first better),-0.101,-0.2143,0.0034
+1,0.0,143,all V (mean),BFRF + fixed plan  minus  always C,difference (negative = first better),-0.2201,-0.4394,-0.0098
+1,0.0,143,all V (mean),FAA-style + fixed plan  minus  always C,difference (negative = first better),-0.3161,-0.6123,-0.0298

@@ -1,0 +1,18 @@
+check,item,value,lo,hi,note
+practice_rivals,FAA-style: table + yes/no experience on flights 1-2,0.1777,,,first-flight log loss 0.5567
+practice_rivals_bfrf_gain,FAA-style: table + yes/no experience on flights 1-2,0.0155,0.0089,0.0251,all 2000+ launches; positive = BFRF better
+practice_rivals_bfrf_gain_first,FAA-style: table + yes/no experience on flights 1-2,0.0961,0.0516,0.1434,first flights; positive = BFRF better
+practice_rivals,NASA-style: table capped at flight 10 + yes/no experience (5+ successes),0.168,,,first-flight log loss 0.4811
+practice_rivals_bfrf_gain,NASA-style: table capped at flight 10 + yes/no experience (5+ successes),0.0059,0.0003,0.0105,all 2000+ launches; positive = BFRF better
+practice_rivals_bfrf_gain_first,NASA-style: table capped at flight 10 + yes/no experience (5+ successes),0.0204,-0.0025,0.0453,first flights; positive = BFRF better
+practice_rivals,BFRF (engine default),0.1621,,,first-flight log loss 0.4607
+spacex_check_gain_all,all providers,0.0046,0.0019,0.0088,"gain from adding provider experience, all 2000+ launches"
+spacex_check_gain_first,all providers,0.0483,0.0226,0.0767,gain on first flights
+spacex_check_odds,all providers / 1-9 earlier launches,0.6445,,,odds ratio against a first-launch provider; final fit on all launches
+spacex_check_odds,all providers / 10-99 earlier launches,0.3828,,,odds ratio against a first-launch provider; final fit on all launches
+spacex_check_odds,all providers / 100+ earlier launches,0.3072,,,odds ratio against a first-launch provider; final fit on all launches
+spacex_check_gain_all,SpaceX removed,0.0055,0.0024,0.0093,"gain from adding provider experience, all 2000+ launches"
+spacex_check_gain_first,SpaceX removed,0.0465,0.0204,0.0727,gain on first flights
+spacex_check_odds,SpaceX removed / 1-9 earlier launches,0.665,,,odds ratio against a first-launch provider; final fit on all launches
+spacex_check_odds,SpaceX removed / 10-99 earlier launches,0.409,,,odds ratio against a first-launch provider; final fit on all launches
+spacex_check_odds,SpaceX removed / 100+ earlier launches,0.3212,,,odds ratio against a first-launch provider; final fit on all launches

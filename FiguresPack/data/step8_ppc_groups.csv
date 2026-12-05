@@ -1,0 +1,79 @@
+model,group,launches,observed,expected,lo,hi,inside
+R0 running rate,all scored launches,3056,148,205.14,178.03,232.26,0
+R0 running rate,first flights,187,41,12.69,5.95,19.43,0
+R0 running rate,flights 2 to 5,501,41,34.0,22.97,45.04,1
+R0 running rate,flights 6 to 10,370,21,25.02,15.55,34.49,1
+R0 running rate,flights 11 and later,1998,45,133.43,111.56,155.3,0
+R0 running rate,provider level 1 (first launch),41,17,2.76,-0.39,5.9,0
+R0 running rate,provider level 2 (1-9),229,43,15.47,8.02,22.91,0
+R0 running rate,provider level 3 (10-99),910,52,62.06,47.16,76.97,1
+R0 running rate,provider level 4 (100+),1876,36,124.86,103.7,146.01,0
+R0 running rate,test/demo flights,85,29,5.67,1.16,10.18,0
+R0 running rate,customer flights,2971,119,199.47,172.73,226.2,0
+R0 running rate,2000-2012,901,54,62.74,47.77,77.72,1
+R0 running rate,2013-2026,2155,94,142.4,119.8,165.0,0
+R1 FAA-style flight-number table,all scored launches,3056,148,161.1,137.13,185.07,1
+R1 FAA-style flight-number table,first flights,187,41,23.78,14.86,32.7,0
+R1 FAA-style flight-number table,flights 2 to 5,501,41,44.44,31.99,56.9,1
+R1 FAA-style flight-number table,flights 6 to 10,370,21,23.24,14.1,32.38,1
+R1 FAA-style flight-number table,flights 11 and later,1998,45,69.64,53.63,85.65,0
+R1 FAA-style flight-number table,provider level 1 (first launch),41,17,4.81,0.79,8.83,0
+R1 FAA-style flight-number table,provider level 2 (1-9),229,43,19.03,10.88,27.18,0
+R1 FAA-style flight-number table,provider level 3 (10-99),910,52,55.52,41.47,69.56,1
+R1 FAA-style flight-number table,provider level 4 (100+),1876,36,81.75,64.58,98.92,0
+R1 FAA-style flight-number table,test/demo flights,85,29,9.68,3.97,15.4,0
+R1 FAA-style flight-number table,customer flights,2971,119,151.42,128.14,174.7,0
+R1 FAA-style flight-number table,2000-2012,901,54,59.69,45.16,74.22,1
+R1 FAA-style flight-number table,2013-2026,2155,94,101.41,82.34,120.48,1
+BFRF (engine default),all scored launches,3056,148,163.34,139.81,186.88,1
+BFRF (engine default),first flights,187,41,32.45,22.6,42.31,1
+BFRF (engine default),flights 2 to 5,501,41,52.23,39.12,65.33,1
+BFRF (engine default),flights 6 to 10,370,21,24.0,14.82,33.19,1
+BFRF (engine default),flights 11 and later,1998,45,54.66,40.49,68.83,1
+BFRF (engine default),provider level 1 (first launch),41,17,11.66,6.15,17.17,1
+BFRF (engine default),provider level 2 (1-9),229,43,34.96,24.58,45.34,1
+BFRF (engine default),provider level 3 (10-99),910,52,57.44,43.23,71.65,1
+BFRF (engine default),provider level 4 (100+),1876,36,59.29,44.66,73.92,0
+BFRF (engine default),test/demo flights,85,29,22.98,15.2,30.76,1
+BFRF (engine default),customer flights,2971,119,140.36,118.15,162.58,1
+BFRF (engine default),2000-2012,901,54,61.02,46.5,75.54,1
+BFRF (engine default),2013-2026,2155,94,102.33,83.8,120.85,1
+Full Bayes (stochastic rival),all scored launches,3056,148,163.43,139.88,186.98,1
+Full Bayes (stochastic rival),first flights,187,41,32.21,22.39,42.03,1
+Full Bayes (stochastic rival),flights 2 to 5,501,41,51.75,38.68,64.82,1
+Full Bayes (stochastic rival),flights 6 to 10,370,21,24.74,15.43,34.05,1
+Full Bayes (stochastic rival),flights 11 and later,1998,45,54.73,40.56,68.9,1
+Full Bayes (stochastic rival),provider level 1 (first launch),41,17,11.72,6.19,17.24,1
+Full Bayes (stochastic rival),provider level 2 (1-9),229,43,35.51,25.04,45.97,1
+Full Bayes (stochastic rival),provider level 3 (10-99),910,52,57.72,43.47,71.98,1
+Full Bayes (stochastic rival),provider level 4 (100+),1876,36,58.49,43.95,73.03,0
+Full Bayes (stochastic rival),test/demo flights,85,29,22.86,15.09,30.63,1
+Full Bayes (stochastic rival),customer flights,2971,119,140.58,118.34,162.81,1
+Full Bayes (stochastic rival),2000-2012,901,54,60.97,46.44,75.49,1
+Full Bayes (stochastic rival),2013-2026,2155,94,102.47,83.93,121.0,1
+Full Bayes + lineage draws,all scored launches,3056,148,156.57,133.42,179.71,1
+Full Bayes + lineage draws,first flights,187,41,30.17,20.53,39.81,0
+Full Bayes + lineage draws,flights 2 to 5,501,41,49.72,36.87,62.57,1
+Full Bayes + lineage draws,flights 6 to 10,370,21,23.79,14.65,32.92,1
+Full Bayes + lineage draws,flights 11 and later,1998,45,52.88,38.94,66.82,1
+Full Bayes + lineage draws,provider level 1 (first launch),41,17,10.57,5.18,15.95,0
+Full Bayes + lineage draws,provider level 2 (1-9),229,43,33.7,23.44,43.97,1
+Full Bayes + lineage draws,provider level 3 (10-99),910,52,55.82,41.78,69.86,1
+Full Bayes + lineage draws,provider level 4 (100+),1876,36,56.47,42.18,70.77,0
+Full Bayes + lineage draws,test/demo flights,85,29,21.01,13.41,28.61,0
+Full Bayes + lineage draws,customer flights,2971,119,135.56,113.69,157.42,1
+Full Bayes + lineage draws,2000-2012,901,54,59.09,44.76,73.42,1
+Full Bayes + lineage draws,2013-2026,2155,94,97.47,79.29,115.65,1
+Boosted trees (ML rival),all scored launches,3056,148,181.2,156.69,205.71,0
+Boosted trees (ML rival),first flights,187,41,35.27,25.34,45.2,1
+Boosted trees (ML rival),flights 2 to 5,501,41,57.42,43.93,70.92,0
+Boosted trees (ML rival),flights 6 to 10,370,21,24.4,15.18,33.62,1
+Boosted trees (ML rival),flights 11 and later,1998,45,64.11,48.79,79.44,0
+Boosted trees (ML rival),provider level 1 (first launch),41,17,12.65,7.17,18.14,1
+Boosted trees (ML rival),provider level 2 (1-9),229,43,39.68,29.04,50.32,1
+Boosted trees (ML rival),provider level 3 (10-99),910,52,59.24,44.89,73.6,1
+Boosted trees (ML rival),provider level 4 (100+),1876,36,69.63,53.77,85.48,0
+Boosted trees (ML rival),test/demo flights,85,29,25.31,17.68,32.93,1
+Boosted trees (ML rival),customer flights,2971,119,155.9,132.61,179.19,0
+Boosted trees (ML rival),2000-2012,901,54,66.32,51.28,81.36,1
+Boosted trees (ML rival),2013-2026,2155,94,114.88,95.53,134.24,0

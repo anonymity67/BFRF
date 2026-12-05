@@ -1,0 +1,25 @@
+level,model,test_logloss,se,skill_share,train_failures,max_total_signal_corr
+L0 short pair,totals logistic,0.3999,0.0073,0.0,496,0.05
+L0 short pair,window-pair logistic,0.3463,0.007,0.861,496,0.05
+L0 short pair,oracle (knows the planted signal),0.3376,0.0072,1.0,496,0.05
+L0 short pair,L1 logistic on windowed features,0.339,0.0072,0.978,496,0.05
+L1 longer lags,totals logistic,0.3911,0.0096,0.0,489,0.22
+L1 longer lags,window-pair logistic,0.3414,0.0098,0.819,489,0.22
+L1 longer lags,oracle (knows the planted signal),0.3305,0.0091,1.0,489,0.22
+L1 longer lags,L1 logistic on windowed features,0.3333,0.009,0.954,489,0.22
+L2 long lags,totals logistic,0.3902,0.0009,0.0,482,0.34
+L2 long lags,window-pair logistic,0.3738,0.0031,0.32,482,0.34
+L2 long lags,oracle (knows the planted signal),0.3389,0.0038,1.0,482,0.34
+L2 long lags,L1 logistic on windowed features,0.3686,0.0027,0.421,482,0.34
+L3 many channels,totals logistic,0.3994,0.0081,0.0,491,0.22
+L3 many channels,window-pair logistic,0.3784,0.0083,0.341,491,0.22
+L3 many channels,oracle (knows the planted signal),0.3377,0.0093,1.0,491,0.22
+L3 many channels,L1 logistic on windowed features,0.3416,0.0075,0.936,491,0.22
+L4 three-step chain,totals logistic,0.3979,0.0097,0.0,479,0.08
+L4 three-step chain,window-pair logistic,0.3819,0.0084,0.222,479,0.08
+L4 three-step chain,oracle (knows the planted signal),0.3262,0.0091,1.0,479,0.08
+L4 three-step chain,L1 logistic on windowed features,0.3751,0.0073,0.318,479,0.08
+L5 sparse and noisy,totals logistic,0.4874,0.0023,0.0,710,0.07
+L5 sparse and noisy,window-pair logistic,0.4958,0.0033,-0.606,710,0.07
+L5 sparse and noisy,oracle (knows the planted signal),0.4736,0.0036,1.0,710,0.07
+L5 sparse and noisy,L1 logistic on windowed features,0.4889,0.0019,-0.105,710,0.07

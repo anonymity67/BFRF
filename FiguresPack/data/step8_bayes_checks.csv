@@ -1,0 +1,163 @@
+check,item,value,lo,hi,note
+prior_sensitivity,"A=5, K=0.3",0.1622,,,first-flight log loss 0.4610; first-flight forecast 16.7%; gain over flight-number table +0.0164
+prior_sensitivity,"A=5, K=0.5",0.1623,,,first-flight log loss 0.4603; first-flight forecast 16.9%; gain over flight-number table +0.0164
+prior_sensitivity,"A=5, K=1",0.1628,,,first-flight log loss 0.4590; first-flight forecast 17.2%; gain over flight-number table +0.0158
+prior_sensitivity,"A=5, K=2",0.1638,,,first-flight log loss 0.4575; first-flight forecast 17.5%; gain over flight-number table +0.0149
+prior_sensitivity,"A=5, K=4",0.1649,,,first-flight log loss 0.4560; first-flight forecast 17.7%; gain over flight-number table +0.0137
+prior_sensitivity,"A=10, K=0.3",0.1622,,,first-flight log loss 0.4612; first-flight forecast 16.7%; gain over flight-number table +0.0161
+prior_sensitivity,"A=10, K=0.5",0.1622,,,first-flight log loss 0.4606; first-flight forecast 16.9%; gain over flight-number table +0.0161
+prior_sensitivity,"A=10, K=1",0.1627,,,first-flight log loss 0.4593; first-flight forecast 17.3%; gain over flight-number table +0.0155
+prior_sensitivity,"A=10, K=2",0.1636,,,first-flight log loss 0.4577; first-flight forecast 17.6%; gain over flight-number table +0.0146
+prior_sensitivity,"A=10, K=4",0.1648,,,first-flight log loss 0.4562; first-flight forecast 17.8%; gain over flight-number table +0.0135
+prior_sensitivity,"A=20, K=0.3",0.1621,,,first-flight log loss 0.4613; first-flight forecast 16.6%; gain over flight-number table +0.0158
+prior_sensitivity,"A=20, K=0.5",0.1621,,,first-flight log loss 0.4608; first-flight forecast 16.9%; gain over flight-number table +0.0157
+prior_sensitivity,"A=20, K=1",0.1626,,,first-flight log loss 0.4594; first-flight forecast 17.3%; gain over flight-number table +0.0153
+prior_sensitivity,"A=20, K=2",0.1635,,,first-flight log loss 0.4578; first-flight forecast 17.7%; gain over flight-number table +0.0144
+prior_sensitivity,"A=20, K=4",0.1646,,,first-flight log loss 0.4563; first-flight forecast 17.9%; gain over flight-number table +0.0133
+prior_sensitivity,"A=40, K=0.3",0.162,,,first-flight log loss 0.4615; first-flight forecast 16.4%; gain over flight-number table +0.0154
+prior_sensitivity,"A=40, K=0.5",0.1621,,,first-flight log loss 0.4609; first-flight forecast 16.7%; gain over flight-number table +0.0154
+prior_sensitivity,"A=40, K=1",0.1625,,,first-flight log loss 0.4596; first-flight forecast 17.1%; gain over flight-number table +0.0150
+prior_sensitivity,"A=40, K=2",0.1633,,,first-flight log loss 0.4579; first-flight forecast 17.6%; gain over flight-number table +0.0141
+prior_sensitivity,"A=40, K=4",0.1644,,,first-flight log loss 0.4563; first-flight forecast 17.9%; gain over flight-number table +0.0131
+prior_sensitivity,"A=80, K=0.3",0.1621,,,first-flight log loss 0.4619; first-flight forecast 16.1%; gain over flight-number table +0.0152
+prior_sensitivity,"A=80, K=0.5",0.162,,,first-flight log loss 0.4614; first-flight forecast 16.4%; gain over flight-number table +0.0152
+prior_sensitivity,"A=80, K=1",0.1624,,,first-flight log loss 0.4599; first-flight forecast 16.8%; gain over flight-number table +0.0148
+prior_sensitivity,"A=80, K=2",0.1631,,,first-flight log loss 0.4581; first-flight forecast 17.3%; gain over flight-number table +0.0141
+prior_sensitivity,"A=80, K=4",0.1641,,,first-flight log loss 0.4564; first-flight forecast 17.6%; gain over flight-number table +0.0131
+prior_sensitivity_summary,log loss range min,0.162,,,25 settings
+prior_sensitivity_summary,log loss range max,0.1649,,,
+prior_sensitivity_summary,settings with gain over table > 0,25.0,,,of 25
+episode_prior,alpha=0.1 / E1,0.0643,,,
+episode_prior,alpha=0.1 / E2,0.1742,,,
+episode_prior,alpha=0.1 / E3,0.1442,,,
+episode_prior,alpha=0.1 / E4,0.4297,,,
+episode_prior,alpha=0.1 / E5,0.1876,,,
+episode_prior,alpha=0.5 / E1,0.0682,,,
+episode_prior,alpha=0.5 / E2,0.1742,,,
+episode_prior,alpha=0.5 / E3,0.1459,,,
+episode_prior,alpha=0.5 / E4,0.4238,,,
+episode_prior,alpha=0.5 / E5,0.1879,,,
+episode_prior,alpha=1 / E1,0.0727,,,
+episode_prior,alpha=1 / E2,0.1744,,,
+episode_prior,alpha=1 / E3,0.1479,,,
+episode_prior,alpha=1 / E4,0.4168,,,
+episode_prior,alpha=1 / E5,0.1882,,,
+episode_prior,alpha=2 / E1,0.0807,,,
+episode_prior,alpha=2 / E2,0.1749,,,
+episode_prior,alpha=2 / E3,0.1515,,,
+episode_prior,alpha=2 / E4,0.404,,,
+episode_prior,alpha=2 / E5,0.1889,,,
+episode_prior,alpha=5 / E1,0.0994,,,
+episode_prior,alpha=5 / E2,0.1768,,,
+episode_prior,alpha=5 / E3,0.16,,,
+episode_prior,alpha=5 / E4,0.3733,,,
+episode_prior,alpha=5 / E5,0.1905,,,
+plan_choice,"new vehicle, provider with 0 launches / A=20.0, K=1.0 / V=1",0.0,,,C
+plan_choice,"new vehicle, provider with 0 launches / A=20.0, K=1.0 / V=3",0.0,,,TC
+plan_choice,"new vehicle, provider with 0 launches / A=20.0, K=1.0 / V=5",0.0,,,TC
+plan_choice,"new vehicle, provider with 0 launches / A=20.0, K=1.0 / V=7",0.0,,,TTTC
+plan_choice,"new vehicle, provider with 0 launches / A=10, K=1.0 / V=1",0.0,,,C
+plan_choice,"new vehicle, provider with 0 launches / A=10, K=1.0 / V=3",0.0,,,TC
+plan_choice,"new vehicle, provider with 0 launches / A=10, K=1.0 / V=5",0.0,,,TC
+plan_choice,"new vehicle, provider with 0 launches / A=10, K=1.0 / V=7",0.0,,,TTTC
+plan_choice,"new vehicle, provider with 0 launches / A=40, K=1.0 / V=1",0.0,,,C
+plan_choice,"new vehicle, provider with 0 launches / A=40, K=1.0 / V=3",0.0,,,TC
+plan_choice,"new vehicle, provider with 0 launches / A=40, K=1.0 / V=5",0.0,,,TC
+plan_choice,"new vehicle, provider with 0 launches / A=40, K=1.0 / V=7",0.0,,,TTTC
+plan_choice,"new vehicle, provider with 0 launches / A=20.0, K=0.3 / V=1",0.0,,,C
+plan_choice,"new vehicle, provider with 0 launches / A=20.0, K=0.3 / V=3",0.0,,,TC
+plan_choice,"new vehicle, provider with 0 launches / A=20.0, K=0.3 / V=5",0.0,,,TC
+plan_choice,"new vehicle, provider with 0 launches / A=20.0, K=0.3 / V=7",0.0,,,TTTC
+plan_choice,"new vehicle, provider with 0 launches / A=20.0, K=4 / V=1",0.0,,,C
+plan_choice,"new vehicle, provider with 0 launches / A=20.0, K=4 / V=3",0.0,,,TC
+plan_choice,"new vehicle, provider with 0 launches / A=20.0, K=4 / V=5",0.0,,,TTC
+plan_choice,"new vehicle, provider with 0 launches / A=20.0, K=4 / V=7",0.0,,,TTTC
+plan_choice,"new vehicle, provider with 0 launches / A=10, K=0.3 / V=1",0.0,,,C
+plan_choice,"new vehicle, provider with 0 launches / A=10, K=0.3 / V=3",0.0,,,TC
+plan_choice,"new vehicle, provider with 0 launches / A=10, K=0.3 / V=5",0.0,,,TC
+plan_choice,"new vehicle, provider with 0 launches / A=10, K=0.3 / V=7",0.0,,,TTTC
+plan_choice,"new vehicle, provider with 0 launches / A=40, K=4 / V=1",0.0,,,C
+plan_choice,"new vehicle, provider with 0 launches / A=40, K=4 / V=3",0.0,,,TC
+plan_choice,"new vehicle, provider with 0 launches / A=40, K=4 / V=5",0.0,,,TTC
+plan_choice,"new vehicle, provider with 0 launches / A=40, K=4 / V=7",0.0,,,TTTC
+plan_choice,"vehicle with one success, provider 5 / A=20.0, K=1.0 / V=1",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=20.0, K=1.0 / V=3",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=20.0, K=1.0 / V=5",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=20.0, K=1.0 / V=7",0.0,,,TTTC
+plan_choice,"vehicle with one success, provider 5 / A=10, K=1.0 / V=1",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=10, K=1.0 / V=3",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=10, K=1.0 / V=5",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=10, K=1.0 / V=7",0.0,,,TTTC
+plan_choice,"vehicle with one success, provider 5 / A=40, K=1.0 / V=1",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=40, K=1.0 / V=3",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=40, K=1.0 / V=5",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=40, K=1.0 / V=7",0.0,,,TTTC
+plan_choice,"vehicle with one success, provider 5 / A=20.0, K=0.3 / V=1",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=20.0, K=0.3 / V=3",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=20.0, K=0.3 / V=5",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=20.0, K=0.3 / V=7",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=20.0, K=4 / V=1",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=20.0, K=4 / V=3",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=20.0, K=4 / V=5",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=20.0, K=4 / V=7",0.0,,,TTTC
+plan_choice,"vehicle with one success, provider 5 / A=10, K=0.3 / V=1",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=10, K=0.3 / V=3",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=10, K=0.3 / V=5",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=10, K=0.3 / V=7",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=40, K=4 / V=1",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=40, K=4 / V=3",0.0,,,C
+plan_choice,"vehicle with one success, provider 5 / A=40, K=4 / V=5",0.0,,,TTC
+plan_choice,"vehicle with one success, provider 5 / A=40, K=4 / V=7",0.0,,,TTTC
+plan_choice,"vehicle with one failure, provider 5 / A=20.0, K=1.0 / V=1",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=20.0, K=1.0 / V=3",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=20.0, K=1.0 / V=5",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=20.0, K=1.0 / V=7",0.0,,,TTTC
+plan_choice,"vehicle with one failure, provider 5 / A=10, K=1.0 / V=1",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=10, K=1.0 / V=3",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=10, K=1.0 / V=5",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=10, K=1.0 / V=7",0.0,,,TTTC
+plan_choice,"vehicle with one failure, provider 5 / A=40, K=1.0 / V=1",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=40, K=1.0 / V=3",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=40, K=1.0 / V=5",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=40, K=1.0 / V=7",0.0,,,TTTC
+plan_choice,"vehicle with one failure, provider 5 / A=20.0, K=0.3 / V=1",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=20.0, K=0.3 / V=3",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=20.0, K=0.3 / V=5",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=20.0, K=0.3 / V=7",0.0,,,TTTC
+plan_choice,"vehicle with one failure, provider 5 / A=20.0, K=4 / V=1",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=20.0, K=4 / V=3",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=20.0, K=4 / V=5",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=20.0, K=4 / V=7",0.0,,,TTTC
+plan_choice,"vehicle with one failure, provider 5 / A=10, K=0.3 / V=1",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=10, K=0.3 / V=3",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=10, K=0.3 / V=5",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=10, K=0.3 / V=7",0.0,,,TTTC
+plan_choice,"vehicle with one failure, provider 5 / A=40, K=4 / V=1",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=40, K=4 / V=3",0.0,,,C
+plan_choice,"vehicle with one failure, provider 5 / A=40, K=4 / V=5",0.0,,,TTC
+plan_choice,"vehicle with one failure, provider 5 / A=40, K=4 / V=7",0.0,,,TTTC
+plan_choice_summary,share of comparisons with the same plan,0.9167,,,
+posterior_predictive,all scored launches,148.0,139.6776,186.7194,launches 3056; expected 163.2; z -1.27; inside the 95% range
+posterior_predictive,first flights,41.0,22.4374,42.1032,launches 187; expected 32.3; z 1.74; inside the 95% range
+posterior_predictive,flights 2 to 5,41.0,39.3672,65.6133,launches 501; expected 52.5; z -1.72; inside the 95% range
+posterior_predictive,flights 6 to 10,21.0,14.9091,33.2969,launches 370; expected 24.1; z -0.66; inside the 95% range
+posterior_predictive,flights 11 and later,45.0,40.1997,68.4702,launches 1998; expected 54.3; z -1.29; inside the 95% range
+posterior_predictive,provider level 1 (first launch),16.0,6.0334,16.9902,launches 40; expected 11.5; z 1.61; inside the 95% range
+posterior_predictive,provider level 2 (1-9),42.0,24.9564,45.7328,launches 220; expected 35.3; z 1.26; inside the 95% range
+posterior_predictive,provider level 3 (10-99),43.0,35.1779,61.2291,launches 775; expected 48.2; z -0.78; inside the 95% range
+posterior_predictive,provider level 4 (100+),47.0,52.4657,83.8115,launches 2021; expected 68.1; z -2.64; outside the 95% range
+posterior_predictive,test/demo flights,29.0,15.1971,30.7422,launches 85; expected 23.0; z 1.52; inside the 95% range
+posterior_predictive,customer flights,119.0,118.0293,162.4284,launches 2971; expected 140.2; z -1.87; inside the 95% range
+posterior_predictive,2000-2012,54.0,46.0391,74.927,launches 901; expected 60.5; z -0.88; inside the 95% range
+posterior_predictive,2013-2026,94.0,84.1519,121.279,launches 2155; expected 102.7; z -0.92; inside the 95% range
+posterior_predictive_deciles,deciles inside 90% range,7.0,,,of 10
+posterior_predictive_readouts,R3,0.1643,,,groups inside 95% range 9 of 13; first flights 41 observed / 30 expected; level 4 47 / 70
+posterior_predictive_readouts,smooth+test (previous default),0.1643,,,groups inside 95% range 9 of 13; first flights 41 observed / 31 expected; level 4 47 / 68
+posterior_predictive_readouts,engine,0.1626,,,groups inside 95% range 12 of 13; first flights 41 observed / 32 expected; level 4 47 / 68
+readout_gain,engine default (four levels + test flag) over the previous smooth default,0.0017,0.0004,0.0033,"log-loss gain 2000-2026, lineage bootstrap 3000 draws; positive = second model better"
+readout_gain,engine default over R3 (the test flag),0.0017,0.0003,0.0037,"log-loss gain 2000-2026, lineage bootstrap 3000 draws; positive = second model better"
+credible_interval,"first flight, provider with 0 launches",0.284,0.0701,0.5453,mean and 10th to 90th percentile of the failure chance
+credible_interval,"first flight, provider with 10 launches",0.1321,0.024,0.2729,mean and 10th to 90th percentile of the failure chance
+credible_interval,"flight 2 after a success, provider 3",0.1443,0.0303,0.2892,mean and 10th to 90th percentile of the failure chance
+credible_interval,"flight 5, one failure in four, provider 8",0.137,0.0551,0.2317,mean and 10th to 90th percentile of the failure chance
+credible_interval,"flight 20, no failures, provider 50",0.0293,0.0058,0.0591,mean and 10th to 90th percentile of the failure chance

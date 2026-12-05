@@ -1,0 +1,4 @@
+name,value,note
+eta,0.10,handling cost on the recoverable part (not derived from data)
+gamma,1.0,curvature; keep 1.0 when tau is a progress fraction
+v,0.0,opportunity term C (not derived from data; user decision pending)

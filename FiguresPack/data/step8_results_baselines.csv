@@ -1,0 +1,7 @@
+rung,log_loss_all,log_loss_first_flights,gain_all,gain_all_lo,gain_all_hi,gain_first,gain_first_lo,gain_first_hi
+R0 constant rate,0.1967,0.6455,-0.0188,-0.0278,-0.0077,-0.0878,-0.1319,-0.0478
+R1 flight-number table,0.1779,0.5577,0.0,0.0,0.0,0.0,0.0,0.0
+R1b vehicle own record,0.1749,0.6441,0.0029,-0.0051,0.01,-0.0864,-0.1302,-0.0467
+R2 chain,0.1698,0.5564,0.0081,0.0031,0.0128,0.0013,-0.0001,0.0028
+R3 + provider experience,0.1639,0.4888,0.014,0.0076,0.0224,0.0689,0.035,0.1055
+R4 + test flag,0.1621,0.4607,0.0157,0.0091,0.0254,0.097,0.0517,0.1452

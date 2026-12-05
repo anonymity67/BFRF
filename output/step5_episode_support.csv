@@ -1,0 +1,96 @@
+check,item,value,lo,hi,note
+rank_first,last 15 years (engine profile) / by share of failures / E1,0.0,,,share of resamples in which this episode ranks first
+rank_first,last 15 years (engine profile) / by share of failures / E2,0.003,,,share of resamples in which this episode ranks first
+rank_first,last 15 years (engine profile) / by share of failures / E3,0.0,,,share of resamples in which this episode ranks first
+rank_first,last 15 years (engine profile) / by share of failures / E4,0.992,,,share of resamples in which this episode ranks first
+rank_first,last 15 years (engine profile) / by share of failures / E5,0.005,,,share of resamples in which this episode ranks first
+rank_first,last 15 years (engine profile) / by share of effort lost / E1,0.0,,,share of resamples in which this episode ranks first
+rank_first,last 15 years (engine profile) / by share of effort lost / E2,0.0,,,share of resamples in which this episode ranks first
+rank_first,last 15 years (engine profile) / by share of effort lost / E3,0.0,,,share of resamples in which this episode ranks first
+rank_first,last 15 years (engine profile) / by share of effort lost / E4,0.998,,,share of resamples in which this episode ranks first
+rank_first,last 15 years (engine profile) / by share of effort lost / E5,0.002,,,share of resamples in which this episode ranks first
+rank_first,"last 15 years (engine profile) / by effort lost, weights shaken / E1",0.0,,,share of resamples in which this episode ranks first
+rank_first,"last 15 years (engine profile) / by effort lost, weights shaken / E2",0.0,,,share of resamples in which this episode ranks first
+rank_first,"last 15 years (engine profile) / by effort lost, weights shaken / E3",0.0,,,share of resamples in which this episode ranks first
+rank_first,"last 15 years (engine profile) / by effort lost, weights shaken / E4",0.967,,,share of resamples in which this episode ranks first
+rank_first,"last 15 years (engine profile) / by effort lost, weights shaken / E5",0.033,,,share of resamples in which this episode ranks first
+share_failures,last 15 years (engine profile) / E1,0.0682,0.0218,0.1317,
+share_effort_lost,last 15 years (engine profile) / E1,0.0016,0.0005,0.0033,
+share_failures,last 15 years (engine profile) / E2,0.1742,0.0963,0.254,
+share_effort_lost,last 15 years (engine profile) / E2,0.0587,0.0299,0.0948,
+share_failures,last 15 years (engine profile) / E3,0.1459,0.0811,0.2213,
+share_effort_lost,last 15 years (engine profile) / E3,0.0943,0.0494,0.1512,
+share_failures,last 15 years (engine profile) / E4,0.4238,0.3083,0.5513,
+share_effort_lost,last 15 years (engine profile) / E4,0.6081,0.4775,0.7255,
+share_failures,last 15 years (engine profile) / E5,0.1879,0.1073,0.2761,
+share_effort_lost,last 15 years (engine profile) / E5,0.2373,0.1359,0.3414,
+e4_lead,last 15 years (engine profile) / E4 share minus best other episode,0.2164,0.051,0.3898,median and 95% interval; positive = E4 ahead
+rank_first,all years / by share of failures / E1,0.0,,,share of resamples in which this episode ranks first
+rank_first,all years / by share of failures / E2,0.018,,,share of resamples in which this episode ranks first
+rank_first,all years / by share of failures / E3,0.0,,,share of resamples in which this episode ranks first
+rank_first,all years / by share of failures / E4,0.974,,,share of resamples in which this episode ranks first
+rank_first,all years / by share of failures / E5,0.008,,,share of resamples in which this episode ranks first
+rank_first,all years / by share of effort lost / E1,0.0,,,share of resamples in which this episode ranks first
+rank_first,all years / by share of effort lost / E2,0.0,,,share of resamples in which this episode ranks first
+rank_first,all years / by share of effort lost / E3,0.0,,,share of resamples in which this episode ranks first
+rank_first,all years / by share of effort lost / E4,0.998,,,share of resamples in which this episode ranks first
+rank_first,all years / by share of effort lost / E5,0.002,,,share of resamples in which this episode ranks first
+rank_first,"all years / by effort lost, weights shaken / E1",0.0,,,share of resamples in which this episode ranks first
+rank_first,"all years / by effort lost, weights shaken / E2",0.0,,,share of resamples in which this episode ranks first
+rank_first,"all years / by effort lost, weights shaken / E3",0.0,,,share of resamples in which this episode ranks first
+rank_first,"all years / by effort lost, weights shaken / E4",0.941,,,share of resamples in which this episode ranks first
+rank_first,"all years / by effort lost, weights shaken / E5",0.059,,,share of resamples in which this episode ranks first
+share_failures,all years / E1,0.09,0.0394,0.1443,
+share_effort_lost,all years / E1,0.0022,0.0009,0.0037,
+share_failures,all years / E2,0.2196,0.1501,0.2921,
+share_effort_lost,all years / E2,0.0792,0.0511,0.1135,
+share_failures,all years / E3,0.1247,0.0703,0.1879,
+share_effort_lost,all years / E3,0.0862,0.0471,0.1347,
+share_failures,all years / E4,0.3708,0.2767,0.4661,
+share_effort_lost,all years / E4,0.5691,0.4543,0.6706,
+share_failures,all years / E5,0.1948,0.131,0.2699,
+share_effort_lost,all years / E5,0.2632,0.1755,0.3646,
+e4_lead,all years / E4 share minus best other episode,0.1406,-0.0001,0.2729,median and 95% interval; positive = E4 ahead
+era_share_failures,before 2000 / E1,0.2121,,,n=14 located failures
+era_share_effort_lost,before 2000 / E1,0.0066,,,n=14
+era_share_failures,before 2000 / E2,0.2955,,,n=14 located failures
+era_share_effort_lost,before 2000 / E2,0.1335,,,n=14
+era_share_failures,before 2000 / E3,0.0328,,,n=14 located failures
+era_share_effort_lost,before 2000 / E3,0.0284,,,n=14
+era_share_failures,before 2000 / E4,0.2298,,,n=14 located failures
+era_share_effort_lost,before 2000 / E4,0.4422,,,n=14
+era_share_failures,before 2000 / E5,0.2298,,,n=14 located failures
+era_share_effort_lost,before 2000 / E5,0.3893,,,n=14
+era_share_failures,2000+ / E1,0.0708,,,n=107 located failures
+era_share_effort_lost,2000+ / E1,0.0017,,,n=107
+era_share_failures,2000+ / E2,0.2123,,,n=107 located failures
+era_share_effort_lost,2000+ / E2,0.0747,,,n=107
+era_share_failures,2000+ / E3,0.1411,,,n=107 located failures
+era_share_effort_lost,2000+ / E3,0.0951,,,n=107
+era_share_failures,2000+ / E4,0.3856,,,n=107 located failures
+era_share_effort_lost,2000+ / E4,0.5776,,,n=107
+era_share_failures,2000+ / E5,0.1902,,,n=107 located failures
+era_share_effort_lost,2000+ / E5,0.2509,,,n=107
+located_vs_unlocated,era: permutation p,0.0,,,chance of a difference this large if location were unrelated to this variable
+located_vs_unlocated,"provider level, all years: permutation p",0.0,,,chance of a difference this large if location were unrelated to this variable
+located_vs_unlocated,"provider level, 2000+ only: permutation p",0.798,,,chance of a difference this large if location were unrelated to this variable
+located_vs_unlocated,"test/demo flight, all years: permutation p",0.105,,,chance of a difference this large if location were unrelated to this variable
+located_vs_unlocated,"test/demo flight, 2000+ only: permutation p",0.173,,,chance of a difference this large if location were unrelated to this variable
+coverage,2000+ located share,0.723,,,107 of 148
+reweighted_2000plus_share_failures,E1,0.0718,,,plain 2000+ 0.0708
+reweighted_2000plus_share_effort_lost,E1,0.0017,,,plain 2000+ 0.0017
+reweighted_2000plus_share_failures,E2,0.2195,,,plain 2000+ 0.2123
+reweighted_2000plus_share_effort_lost,E2,0.0778,,,plain 2000+ 0.0747
+reweighted_2000plus_share_failures,E3,0.1367,,,plain 2000+ 0.1411
+reweighted_2000plus_share_effort_lost,E3,0.0928,,,plain 2000+ 0.0951
+reweighted_2000plus_share_failures,E4,0.3769,,,plain 2000+ 0.3856
+reweighted_2000plus_share_effort_lost,E4,0.5684,,,plain 2000+ 0.5776
+reweighted_2000plus_share_failures,E5,0.1952,,,plain 2000+ 0.1902
+reweighted_2000plus_share_effort_lost,E5,0.2592,,,plain 2000+ 0.2509
+coverage_by_decade,1960s,0.02,,,2 of 115
+coverage_by_decade,1970s,0.01,,,1 of 80
+coverage_by_decade,1980s,0.06,,,3 of 49
+coverage_by_decade,1990s,0.15,,,8 of 54
+coverage_by_decade,2000s,0.57,,,21 of 37
+coverage_by_decade,2010s,0.7,,,35 of 50
+coverage_by_decade,2020s,0.84,,,51 of 61

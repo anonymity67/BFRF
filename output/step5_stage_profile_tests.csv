@@ -1,0 +1,6 @@
+test,n,gain,lo,hi
+pooled profile vs uniform,107,0.0469,-0.047,0.1391
+"per-lineage profile vs pooled, light shrinkage (10)",107,-0.0077,-0.0237,0.01
+"per-lineage profile vs pooled, heavy shrinkage (100)",107,-0.0004,-0.0023,0.0016
+"per-provider-level profile vs pooled, light shrinkage (10)",107,-0.0087,-0.0555,0.0362
+"per-provider-level profile vs pooled, heavy shrinkage (30)",107,0.0032,-0.0208,0.027

@@ -1,0 +1,13 @@
+case,q_pct,checked,naive,c1,c2,c3,c4,c5,c6,c7,c8,c9
+"first flight, brand-new provider",28.4,9,3,1,1,1,1,1,1,1,1,1
+"first flight, provider with 5 launches",20.4,9,4,1,1,1,1,1,1,1,1,1
+"first flight, provider with 50",13.2,9,4,1,1,1,1,1,1,1,1,1
+"first flight, provider with 500",10.9,9,3,1,1,1,1,1,1,1,1,1
+"one success, provider 1 launch",14.4,9,4,1,1,1,1,1,1,1,1,1
+"one failure, provider 1 launch",23.8,9,4,1,1,1,1,1,1,1,1,1
+"six successes, provider 6",7.3,9,5,1,1,1,1,1,1,1,1,1
+"ten flights, one failure, provider 150",5.6,9,4,1,1,1,1,1,1,1,1,1
+"four flights, two failures, provider 8",18.4,9,4,1,1,1,1,1,1,1,1,1
+"45 flights, no failures, provider 300",0.9,9,5,1,1,1,1,1,1,1,1,1
+"near the Medium/High line (SSS, provider 1)",9.8,9,3,1,1,1,1,1,1,1,1,1
+"near the High/Critical line (SFS, provider 1)",16.1,9,3,1,1,1,1,1,1,1,1,1

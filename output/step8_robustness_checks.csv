@@ -1,0 +1,30 @@
+check,quantity,estimate,lo,hi,note
+four_levels_vs_two_boxes,all launches,0.0027,0.0005,0.0059,positive = four levels better
+four_levels_vs_two_boxes,first flights of a vehicle,0.0185,0.0022,0.0366,positive = four levels better
+placebo_provider_shuffle,smooth log / all launches,0.003,-0.001,0.0003,real gain; lo/hi = 2.5/97.5 percentile of 300 within-year shuffles (mean -0.0002); p = 0.003
+placebo_provider_shuffle,smooth log / first flights,0.0524,-0.0046,0.0065,real gain; lo/hi = 2.5/97.5 percentile of 300 within-year shuffles (mean +0.0006); p = 0.003
+placebo_provider_shuffle,four levels / all launches,0.0055,-0.0008,0.0003,real gain; lo/hi = 2.5/97.5 percentile of 300 within-year shuffles (mean -0.0002); p = 0.003
+placebo_provider_shuffle,four levels / first flights,0.0699,-0.0062,0.0057,real gain; lo/hi = 2.5/97.5 percentile of 300 within-year shuffles (mean -0.0005); p = 0.003
+tuned_vs_forward,1990-99 (the three chain settings were tuned here),0.0177,0.0057,0.0303,"891 launches, 54 failures"
+tuned_vs_forward,2000-2012 (forward),0.014,-0.0016,0.0316,"901 launches, 54 failures"
+tuned_vs_forward,2013-2026 (forward),0.0364,0.0182,0.0491,"2155 launches, 94 failures"
+tuned_vs_forward,"2000-2026 (forward, all)",0.0298,0.0151,0.0416,"3056 launches, 148 failures"
+more_renamed_providers,smooth log / all launches,0.0042,0.001,0.0091,current merge gives +0.0030
+more_renamed_providers,smooth log / first flights,0.0637,0.0381,0.0908,current merge gives +0.0524
+more_renamed_providers,four levels / all launches,0.0074,0.0033,0.0141,current merge gives +0.0055
+more_renamed_providers,four levels / first flights,0.0892,0.0481,0.1331,current merge gives +0.0699
+cold_start_by_flight,flight 1,14.4467,16.593,28.3875,"forecast %; lo/hi = 95% Wilson interval of the observed % (21.9); 187 launches, 41 failures"
+cold_start_by_flight,flight 2,12.8466,6.1127,15.7429,"forecast %; lo/hi = 95% Wilson interval of the observed % (9.9); 151 launches, 15 failures"
+cold_start_by_flight,flight 3,10.5702,6.2784,16.6554,"forecast %; lo/hi = 95% Wilson interval of the observed % (10.4); 135 launches, 14 failures"
+cold_start_by_flight,flight 4,9.3457,3.6635,13.4647,"forecast %; lo/hi = 95% Wilson interval of the observed % (7.1); 112 launches, 8 failures"
+cold_start_by_flight,flight 5,8.3882,1.5204,9.5629,"forecast %; lo/hi = 95% Wilson interval of the observed % (3.9); 103 launches, 4 failures"
+cold_start_by_flight,flight 6-10,6.9505,3.7419,8.5205,"forecast %; lo/hi = 95% Wilson interval of the observed % (5.7); 370 launches, 21 failures"
+cold_start_by_flight,flight 11+,3.037,1.6875,3.0003,"forecast %; lo/hi = 95% Wilson interval of the observed % (2.3); 1998 launches, 45 failures"
+cold_start_flight2_by_flight1,flight 2 after a flight-1 success,10.8522,2.2732,10.3153,"forecast %; lo/hi = 95% Wilson interval of the observed % (4.9); 122 launches, 6 failures"
+cold_start_flight2_by_flight1,flight 2 after a flight-1 failure,21.237,17.2754,49.2305,"forecast %; lo/hi = 95% Wilson interval of the observed % (31.0); 29 launches, 9 failures"
+first_flights_vs_baselines,running global rate (no structure),6.7847,,,mean forecast %; log loss 0.6462; AUC 0.385; observed 21.9%
+first_flights_vs_baselines,"flight-number table (R1, FAA-style)",12.7156,,,mean forecast %; log loss 0.5577; AUC 0.490; observed 21.9%
+first_flights_vs_baselines,chain: table x lineage factor,12.8405,,,mean forecast %; log loss 0.5564; AUC 0.494; observed 21.9%
+first_flights_vs_baselines,chain + smooth provider curve,14.4467,,,mean forecast %; log loss 0.5040; AUC 0.775; observed 21.9%
+first_flights_vs_baselines,chain + four provider levels (R3),15.7946,,,mean forecast %; log loss 0.4865; AUC 0.750; observed 21.9%
+first_flights_vs_baselines,R3 + test/demo flag (engine default),17.2568,,,mean forecast %; log loss 0.4594; AUC 0.781; observed 21.9%

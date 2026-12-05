@@ -1,0 +1,6 @@
+episode,name,share_of_failures,effort_if_fail
+E1,Pad & liftoff,0.0682,0.01
+E2,First-stage ascent,0.1742,0.1467
+E3,Staging,0.1459,0.2813
+E4,Upper-stage burn,0.4238,0.6247
+E5,Orbit insertion & deployment,0.1879,0.55
