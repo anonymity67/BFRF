@@ -1,4 +1,4 @@
-# BFRF — Bayesian Factful Risk Forecasting for spacecraft launch failure
+# BFRF — Bayesian Forward-tested Risk Forecasting for spacecraft launch failure
 
 BFRF forecasts how likely the next orbital launch is to fail, how much of the flight's effort a failure would destroy, and whether to fly a customer payload directly or test first. Every forecasting part is kept only if it improves a forward test on 7,240 orbital launches from Launch Library 2, in which each forecast uses only earlier launches.
 
